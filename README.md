@@ -9,4 +9,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
+## Math
+|  |
+| ------- |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+## String
+|  |
+| ------- |
+| [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 <!---LeetCode Topics End-->
