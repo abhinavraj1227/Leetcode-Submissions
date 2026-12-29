@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
+| [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
 ## Math
 |  |
 | ------- |
@@ -16,5 +17,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
+## Design
+|  |
+| ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+## Hash Function
+|  |
+| ------- |
+| [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
 <!---LeetCode Topics End-->
