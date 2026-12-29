@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 ## Math
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Design
 |  |
@@ -27,4 +29,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+## Greedy
+|  |
+| ------- |
+| [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 <!---LeetCode Topics End-->
