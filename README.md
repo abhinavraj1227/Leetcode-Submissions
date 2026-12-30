@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
@@ -13,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 ## Math
 |  |
@@ -26,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## Design
@@ -53,4 +56,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2485-find-the-pivot-integer](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2485-find-the-pivot-integer) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
