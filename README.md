@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 ## Hash Table
 |  |
 | ------- |
@@ -39,4 +40,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
+## Simulation
+|  |
+| ------- |
+| [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 <!---LeetCode Topics End-->
