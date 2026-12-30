@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
+| [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
 ## Hash Table
 |  |
 | ------- |
@@ -14,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## String
 |  |
@@ -33,4 +35,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
+## Matrix
+|  |
+| ------- |
+| [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
 <!---LeetCode Topics End-->
