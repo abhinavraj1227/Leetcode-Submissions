@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
+| [3099-harshad-number](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3099-harshad-number) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
 ## String
