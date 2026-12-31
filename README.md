@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
+| [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
@@ -67,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
@@ -89,4 +91,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
+## Two Pointers
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
