@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0048-rotate-image](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0048-rotate-image) |
+| [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
 ## Number Theory
 |  |
@@ -79,4 +81,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1913-maximum-product-difference-between-two-pairs) |
+## Stack
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
 <!---LeetCode Topics End-->
