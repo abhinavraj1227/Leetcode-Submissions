@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [1844-replace-all-digits-with-characters](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 | [3986-number-of-elapsed-seconds-between-two-times](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3986-number-of-elapsed-seconds-between-two-times) |
