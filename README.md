@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3131-find-the-integer-added-to-array-i) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Hash Table
 |  |
@@ -20,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Math
 |  |
 | ------- |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [1019-next-greater-node-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1019-next-greater-node-in-linked-list) |
 | [2807-insert-greatest-common-divisors-in-linked-list](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2807-insert-greatest-common-divisors-in-linked-list) |
+| [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 ## Number Theory
 |  |
 | ------- |
