@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0041-first-missing-positive](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0041-first-missing-positive) |
 | [0141-linked-list-cycle](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0141-linked-list-cycle) |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0535-encode-and-decode-tinyurl](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/0535-encode-and-decode-tinyurl) |
+| [1796-second-largest-digit-in-a-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2405-optimal-partition-of-string](https://github.com/abhinavraj1227/Leetcode-Submissions/tree/master/2405-optimal-partition-of-string) |
